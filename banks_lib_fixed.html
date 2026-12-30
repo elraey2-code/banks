@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>بنوك الأسئلة التفاعلية | مدارس الأقصى</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="بنوك الأسئلة">
+<meta name="theme-color" content="#0c2935">
+<link rel="apple-touch-icon" href="./icons/icon-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<style>
+  :root{--bg:#0c2935;--bg2:#123c4b;--ink:#f6fcfd;--mut:#a8c4cc;--accent:#ff7f2e}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:radial-gradient(120% 80% at 50% 0%,#16485a 0%,#0c2935 60%);color:var(--ink);font:500 16px/1.7 "Segoe UI",Tahoma,Arial,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:28px 18px 40px}
+  header{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+  header img{width:64px;height:64px;border-radius:14px;background:#fff;padding:6px}
+  h1{font-size:21px;margin:0;font-weight:800}
+  .sub{color:var(--mut);font-size:13.5px;margin:2px 0 0}
+  .hint{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:12px 14px;font-size:13.5px;color:#d8eaef;margin:18px 0 22px}
+  .hint b{color:#fff}
+  .grid{display:grid;gap:12px}
+  .card{display:flex;flex-direction:column;gap:3px;text-decoration:none;color:inherit;background:linear-gradient(180deg,#16414f,#113240);border:1px solid rgba(255,255,255,.13);border-radius:16px;padding:15px 16px;transition:transform .12s ease,border-color .12s ease}
+  .card:active{transform:scale(.99)}
+  .card:hover{border-color:rgba(255,127,46,.6)}
+  .card .t{font-size:17px;font-weight:800}
+  .card .s{font-size:13px;color:var(--mut)}
+  .card .go{font-size:13px;color:var(--accent);margin-top:6px;font-weight:700}
+  footer{margin-top:26px;color:var(--mut);font-size:12.5px;text-align:center;line-height:1.9}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="./icons/icon-192.png" alt="شعار مدارس الأقصى">
+    <div>
+      <h1>بنوك الأسئلة التفاعلية</h1>
+      <p class="sub">مدارس الأقصى الأهلية والعالمية · إعداد أ/ محمد الراعي</p>
+    </div>
+  </header>
+
+  <div class="hint">
+    <b>كيف يعمل من غير نت:</b> افتح البنك مرة واحدة والنت شغال، استنى لحد ما يفتح، وبعدها من زر المشاركة في سفاري اختار «إضافة إلى الشاشة الرئيسية». من ساعتها يفتح من غير إنترنت ويشتغل زي التطبيق.
+  </div>
+
+  <div class="grid">
+    <a class="card" href="./care/">
+      <span class="t">الرعاية الصحية</span>
+      <span class="s">بنك أسئلة الرعاية الصحية التفاعلي</span>
+      <span class="go">افتح البنك ←</span>
+    </a>
+    <a class="card" href="./fitness/">
+      <span class="t">اللياقة والثقافة الصحية</span>
+      <span class="s">بنك أسئلة اللياقة والثقافة الصحية</span>
+      <span class="go">افتح البنك ←</span>
+    </a>
+    <a class="card" href="./tahsili1046/">
+      <span class="t">تحصيلي الأحياء 1046</span>
+      <span class="s">بنك 1046 لتحصيلي الأحياء</span>
+      <span class="go">افتح البنك ←</span>
+    </a>
+    <a class="card" href="./earthspace/">
+      <span class="t">علوم الأرض والفضاء</span>
+      <span class="s">علوم الأرض والفضاء ١-١</span>
+      <span class="go">افتح البنك ←</span>
+    </a>
+    <a class="card" href="./physics31/">
+      <span class="t">فيزياء 3-1</span>
+      <span class="s">فيزياء ٣-١ — بنك أسئلة محلول</span>
+      <span class="go">افتح البنك ←</span>
+    </a>
+    <a class="card" href="./physics2/">
+      <span class="t">فيزياء ٢</span>
+      <span class="s">فيزياء ٢ — بنك أسئلة محلول</span>
+      <span class="go">افتح البنك ←</span>
+    </a>
+    <a class="card" href="https://elraey2-code.github.io/bank2027/">
+      <span class="t">تجميعات أحياء 2027</span>
+      <span class="s">بنك تجميعات أينشتاين ٢٠٢٧ — ١٩٩٥ سؤالًا</span>
+      <span class="go">افتح البنك ←</span>
+    </a>
+  </div>
+
+  <footer>
+    كل البنوك تشتغل بدون إنترنت بعد أول فتح.<br>
+    أ/ محمد الراعي · 0530617262
+  </footer>
+</div>
+<script>
+if ('serviceWorker' in navigator) {
+  addEventListener('load', function () { navigator.serviceWorker.register('./sw.js').catch(function () {}); });
+}
+</script>
+</body>
+</html>
